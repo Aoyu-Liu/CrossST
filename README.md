@@ -33,7 +33,7 @@ nohup python -u fine_tuning.py --data CAD5_10 --d_model 32 --device cuda:0 > fin
 ```
 
 # 🎯 Results
-Errata: The reported results of FlashST on CAD3 were transcribed incorrectly. The corrected metrics are MAE: 30.19, RMSE: 49.7, MAPE: 27.03%.
+Errata: The reported results of FlashST on CAD3 Missing were transcribed incorrectly. The corrected metrics are MAE: 30.19, RMSE: 49.7, MAPE: 27.03%.
 <p align="center">
   <img src="figs/r1.png" width="100%">
 </p>
